@@ -40,4 +40,4 @@ Decryption key
 Shaxsiy media ma'lumotlari
 ```
 
-Ehtimoliy xavfsizlik muammosi uchun [[Security Policy]] qoidalariga amal qiling.
+Ehtimoliy xavfsizlik muammosi uchun [Security Policy](https://github.com/ElyorErgashov2010/DownloadHelper/security/policy) qoidalariga amal qiling.
